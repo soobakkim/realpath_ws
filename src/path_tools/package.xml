@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>path_tools</name>
+  <version>0.0.0</version>
+  <description>Path recording from odometry and DB viewing in RViz</description>
+  <maintainer email="kimsoo04172@gmail.com">soo</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>tf_transformations</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
